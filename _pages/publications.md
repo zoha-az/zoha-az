@@ -11,6 +11,13 @@ author_profile: true
 
 ## Conference & Workshop Papers
 
+**EVLM: Intent-Driven Edge Vision Language Model for UAV-Based Power Line Inspection**
+R. Farahani, Z. Azimi, I. Murturi, A. Goknil, S. Sen, C. Timmerer, S. Dustdar
+*IEEE International Conference on Edge Computing & Communications (EDGE), 2026*
+{: .pub-entry}
+
+---
+
 **ELLMPEG: An Edge-based Agentic LLM Video Processing Tool**
 Z. Azimi, R. Farahani, R. Prodan, C. Timmerer
 *17th ACM Multimedia Systems Conference (MMSys), 2026*
