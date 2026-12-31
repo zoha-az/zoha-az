@@ -7,17 +7,23 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am **Zoha Azimi**, a PhD researcher and University Assistant at the [Institute of Information Technology (ITEC)](https://www.aau.at/itec/), Universität Klagenfurt, Austria.
+I am a PhD researcher and University Assistant at the [Institute of Information Technology (ITEC)](https://www.aau.at/itec/), Universität Klagenfurt, Austria.
 
-My research focuses on **AI-assisted, energy-efficient video streaming** — exploring how large language models (LLMs) and machine learning can optimize video processing while reducing energy consumption and improving sustainability. I am supervised by [Prof. Christian Timmerer](https://timmerer.com/) and [Prof. Radu Prodan](https://scholar.google.com/citations?user=QfyMFnIAAAAJ), and advised by [Dr. Reza Farahani](https://rezafar.github.io/).
+My research is on **efficient AI**, with a focus on running large language and vision-language models on resource-constrained hardware. I work on reinforcement learning for inference orchestration, agentic LLM systems, fine-tuning and deploying vision-language models on edge devices, and energy-aware video encoding.
+
+I am supervised by [Prof. Christian Timmerer](https://timmerer.com/) and advised by [Dr. Reza Farahani](https://rezafar.github.io/).
 
 ## Research Interests
-- Large Language Models (LLMs) for multimedia systems
-- Edge AI and distributed computing
-- Energy-efficient video streaming and encoding
-- Deep learning for computer vision and signal processing
+- Efficient LLM/VLM inference
+- Model compression
+- Adaptive inference
+- Reinforcement learning
+- Multimodal learning
 
 ## News
-- **2026** — Paper accepted at ACM MMSys 2026: *ELLMPEG: An Edge-based Agentic LLM Video Processing Tool*
-- **2025** — Paper presented at ScaleSys 2025 and Mile-High Video 2025
-- **2024** — Papers presented at QoMEX 2024 and EUSIPCO 2024
+- **Nov 2026**: New preprint, [*AeroPoint*](https://arxiv.org/abs/2611.31671), on point cloud inspection with drones
+- **Sep 2026**: [*Cloud, Edge, or Split?*](https://arxiv.org/abs/2609.25415) accepted at iEDGE 2026
+- **2026**: [*DRLM*](https://arxiv.org/abs/2609.00442) accepted at IEEE GLOBECOM 2026
+- **May 2026**: [*EVLM*](https://doi.org/10.1109/EDGE72783.2026.00014) accepted at IEEE EDGE 2026
+- **2026**: [*ELLMPEG*](https://doi.org/10.1145/3793853.3795760) published at ACM MMSys 2026
+- **2026**: [Survey](https://arxiv.org/abs/2406.02302) published in ACM Computing Surveys
