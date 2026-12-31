@@ -7,26 +7,8 @@ author_profile: true
 
 ## Conference Presentations
 
-**AI-Assisted Energy-Efficient Multimedia Systems**
-*ACM Multimedia Systems Conference (MMSys), Bari, Italy, 2026*
-{: .pub-entry}
-
----
-
-**ELLMPEG: An Edge-based Agentic LLM Video Processing Tool**
-*17th ACM Multimedia Systems Conference (MMSys), Bari, Italy, 2026*
-{: .pub-entry}
-
----
-
 **Predicting Encoding Energy from Low-Pass Anchors for Green Video Streaming**
-*1st International Workshop on Intelligent and Scalable Systems Across the Computing Continuum (ScaleSys), co-located with ACM MMSys, 2025*
-{: .pub-entry}
-
----
-
-**Towards an Energy-Efficient Video Processing Tool with LLMs**
-*4th Mile-High Video Conference, Denver, CO, USA, 2025*
+*1st International Workshop on Intelligent and Scalable Systems Across the Computing Continuum (ScaleSys), in conjunction with IoT 2025*
 {: .pub-entry}
 
 ---
