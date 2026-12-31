@@ -19,8 +19,9 @@ main:
     url: /talks/
   - title: "Teaching"
     url: /teaching/
-  - title: "CV"
-    url: /cv/
+  # CV hidden for now; remove the # signs to show it again
+  # - title: "CV"
+  #   url: /cv/
  
     
   # - title: "CV"
